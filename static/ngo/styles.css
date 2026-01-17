@@ -1,0 +1,6 @@
+/* styles.css — subtle, modern look */
+body { background: #f6faf7; }
+.card { border-radius: 12px; }
+.list-group-item { border: none; border-bottom: 1px solid rgba(0,0,0,.05); }
+.alert { border-radius: 10px; }
+#ndvi-chart, #rank-chart { background: #fff; border-radius: 8px; }

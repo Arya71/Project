@@ -1,0 +1,45 @@
+/* static/gov/styles.css */
+body {
+    background-color: #f8f9fa;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.navbar-brand i {
+    font-size: 1.5rem;
+}
+
+.kpi-card h4 {
+    color: var(--bs-primary);
+}
+
+.ngo-list-container {
+    max-height: 450px; /* Increased height */
+    overflow-y: auto;
+}
+
+.ngo-list-item {
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.ngo-list-item:hover, .ngo-list-item.active {
+    background-color: #e9ecef;
+    border-left: 4px solid var(--bs-primary);
+}
+
+#ngo-details-iframe {
+    width: 100%;
+    height: 700px; /* Taller iframe */
+    border: 1px solid #dee2e6;
+    border-radius: .5rem;
+}
+
+.card {
+    border: none;
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: .5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+

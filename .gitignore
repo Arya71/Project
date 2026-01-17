@@ -1,0 +1,117 @@
+privat_key.json
+
+####################################
+# 🔐 Secrets & Environment
+####################################
+.env
+.env.*
+*.env
+secrets.*
+credentials.*
+*.key
+*.pem
+*.crt
+
+####################################
+# 🚫 Explicit files you asked to ignore
+####################################
+templates/forecast.html
+templates/ngo/dashboard.html
+ngo_app.py
+app.py
+backend.py
+templates/
+utils/
+utils/model.py
+deforestation_unet_full_model.pt
+forecast_api.py
+forecast_app.py
+forecast_backend2.py
+ngo_backend.py
+training.py
+**/forecast.html
+**/ngo_app.py
+ndvi_cache/
+####################################
+# 🐍 Python
+####################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+####################################
+# 📦 Virtual Environments
+####################################
+venv/
+.env/
+.venv/
+virtualenv/
+pip-wheel-metadata/
+
+####################################
+# 🧪 Jupyter / Data Science
+####################################
+.ipynb_checkpoints/
+*.ipynb
+data/
+datasets/
+*.h5
+*.pkl
+*.joblib
+
+####################################
+# 📊 ML / AI Artifacts
+####################################
+models/
+checkpoints/
+runs/
+wandb/
+mlruns/
+
+####################################
+# 🌐 Web / Frontend
+####################################
+node_modules/
+dist/
+build/
+*.map
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+####################################
+# 🗄️ Databases
+####################################
+*.sqlite3
+*.db
+*.sql
+
+####################################
+# 📝 Logs & Temp
+####################################
+logs/
+*.log
+tmp/
+temp/
+
+####################################
+# 💻 OS / Editor junk
+####################################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+####################################
+# 📦 Packaging
+####################################
+*.egg-info/
+.eggs/
+build/
+dist/
